@@ -23,6 +23,15 @@
 - **Restablecer** vuelve a los valores de fábrica.
 - Interfaz en español e inglés, según el idioma del sistema.
 
+
+## Capturas
+
+<p align="center">
+<img src="screenshots/1.png" alt="MakCam ajustes generales" width="32%" />
+<img src="screenshots/2.png" alt="MakCam ajustes avanzados" width="32%" />
+<img src="screenshots/3.png" alt="MakCam sobre nosotros" width="32%" />
+</p>
+
 ## Instalación
 
 ```bash

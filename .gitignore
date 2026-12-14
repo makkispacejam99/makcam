@@ -9,7 +9,6 @@ build-dir/
 *.zip
 *.tar.gz
 releases/
-screenshots/
 *.bak*
 *~
 *.swp
