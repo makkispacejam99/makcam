@@ -1,0 +1,181 @@
+window {
+    background-color: #1e080c;
+}
+
+headerbar {
+    background-image: none;
+    background-color: #260b10;
+    box-shadow: none;
+    border-bottom: 1px solid #3a141b;
+    min-height: 44px;
+}
+
+.titulo {
+    color: #f7f2f3;
+    font-weight: 800;
+    font-size: 17px;
+}
+
+.subtitulo {
+    color: #d6c7ca;
+    font-size: 11px;
+    margin-top: -2px;
+}
+
+label {
+    color: #f7f2f3;
+}
+
+button {
+    background-image: none;
+    background-color: #33101a;
+    color: #f7f2f3;
+    border: 1px solid #4a1a25;
+    border-radius: 10px;
+    padding: 5px 14px;
+    box-shadow: none;
+}
+
+button:hover {
+    background-color: #42141f;
+}
+
+button:active {
+    background-color: #f28b93;
+    color: #1e080c;
+}
+
+button.boton-guardar {
+    background-image: none;
+    background-color: #e32e44;
+    color: #ffffff;
+    border: none;
+    font-weight: 700;
+    padding: 7px 22px;
+}
+
+button.boton-guardar:hover {
+    background-color: #f04a5e;
+}
+
+button.boton-guardar:active {
+    background-color: #c8414f;
+    color: #ffffff;
+}
+
+.vista {
+    background-color: #140508;
+    border: 1px solid #3a141b;
+    border-radius: 14px;
+}
+
+.menu-lateral {
+    background-color: #260b10;
+    border-radius: 12px;
+    padding: 4px;
+}
+
+.menu-lateral row {
+    border-radius: 9px;
+    background-color: transparent;
+}
+
+.menu-lateral row:hover {
+    background-color: #33101a;
+}
+
+.menu-lateral row:selected {
+    background-color: #42141f;
+}
+
+.menu-lateral row:selected label {
+    color: #f7f2f3;
+    font-weight: 700;
+}
+
+.menu-icono {
+    color: #f28b93;
+}
+
+combobox button {
+    background-color: #260b10;
+    border-radius: 10px;
+    padding: 6px 12px;
+}
+
+combobox arrow {
+    color: #f28b93;
+}
+
+scale trough {
+    background-color: #35121b;
+    border-radius: 6px;
+    min-height: 8px;
+    min-width: 120px;
+}
+
+scale highlight {
+    background-image: none;
+    background-color: #f28b93;
+    border-radius: 6px;
+}
+
+scale slider {
+    background-image: none;
+    background-color: #f7f2f3;
+    border: 2px solid #f28b93;
+    border-radius: 9px;
+    min-width: 16px;
+    min-height: 16px;
+    box-shadow: none;
+    margin: -5px 0;
+}
+
+scale:disabled highlight {
+    background-color: #5a3038;
+}
+
+switch {
+    background-image: none;
+    background-color: #35121b;
+    border-radius: 12px;
+}
+
+switch:checked {
+    background-image: none;
+    background-color: #f28b93;
+}
+
+switch slider {
+    background-image: none;
+    background-color: #f7f2f3;
+    border-radius: 10px;
+    box-shadow: none;
+}
+
+.control-nombre {
+    font-weight: 600;
+    font-size: 14px;
+    color: #f7f2f3;
+}
+
+.control-valor {
+    font-weight: 700;
+    font-size: 13px;
+    color: #f28b93;
+}
+
+.estado {
+    font-size: 12px;
+    color: #d6c7ca;
+}
+
+scrollbar slider {
+    background-color: #4a1a25;
+    border-radius: 6px;
+    min-width: 8px;
+}
+
+scrollbar slider:hover {
+    background-color: #6b2431;
+}

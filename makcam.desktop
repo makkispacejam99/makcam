@@ -1,0 +1,18 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=MakCam
+Name[en]=MakCam
+GenericName=Ajustes de la cámara
+GenericName[en]=Camera settings
+Comment=Ajusta el brillo, el color y la exposición de tu cámara
+Comment[en]=Adjust your camera brightness, color and exposure
+Exec=/home/leonel_rodriguez/.local/bin/makcam
+Icon=makcam
+Terminal=false
+Categories=Utility;Settings;DesktopSettings;HardwareSettings;
+Keywords=camara;webcam;brillo;contraste;exposicion;ajustes;
+Keywords[en]=camera;webcam;brightness;contrast;exposure;settings;
+StartupNotify=true
+StartupWMClass=makcam
+NoDisplay=false
